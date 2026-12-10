@@ -72,7 +72,7 @@
 ## 找到我
 
 - 作品与更新：**[aione1.com](https://aione1.com)**
-- 写点东西的地方：**[姚毛毛的博客园](https://www.cnblogs.com/yaomaomao)**
+- 写点东西的地方：**[姚毛毛的博客园](https://www.cnblogs.com/yaomaomao)**，文章索引在 [yaomaomao](https://github.com/kiok1210/yaomaomao)
 - 代码与 Issues：**就在这儿**，随手开个 Issue 也行
 
 <div align="center">
